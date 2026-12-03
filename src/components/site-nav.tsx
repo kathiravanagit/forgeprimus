@@ -61,7 +61,7 @@ export function SiteNav() {
             : "border-line/60 bg-paper/80 backdrop-blur-sm",
         )}
       >
-        <div className="container-x flex h-[74px] items-center justify-between gap-6">
+        <div className="container-x flex h-18.5 items-center justify-between gap-6">
           <Logo />
 
           <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">
@@ -99,7 +99,7 @@ export function SiteNav() {
             <Link
               href="/contact#book"
               aria-label={site.bookingLabel}
-              className="btn btn-primary px-3.5 py-2.5 text-[0.58rem] tracking-[0.1em] sm:hidden"
+              className="btn btn-primary px-3.5 py-2.5 text-[0.58rem] tracking-widest sm:hidden"
             >
               Book
             </Link>
@@ -116,7 +116,7 @@ export function SiteNav() {
               aria-expanded={open}
               className="flex h-10 w-10 items-center justify-center border border-line-strong text-ink transition-colors hover:bg-ink hover:text-paper lg:hidden"
             >
-              <span className="flex w-4 flex-col gap-[5px]">
+              <span className="flex w-4 flex-col gap-1.25">
                 <span className="block h-px w-full bg-current" />
                 <span className="block h-px w-full bg-current" />
                 <span className="block h-px w-2/3 bg-current" />
@@ -133,14 +133,14 @@ export function SiteNav() {
 
       <div
         className={cn(
-          "fixed inset-0 z-[78] flex flex-col bg-ink text-paper transition-[opacity,visibility] duration-500 lg:hidden",
+          "fixed inset-0 z-78 flex flex-col bg-ink text-paper transition-[opacity,visibility] duration-500 lg:hidden",
           open ? "visible opacity-100" : "invisible opacity-0",
         )}
         role="dialog"
         aria-modal="true"
         aria-label="Menu"
       >
-        <div className="container-x flex h-[74px] items-center justify-between border-b border-paper/15">
+        <div className="container-x flex h-18.5 items-center justify-between border-b border-paper/15">
           <Logo tone="paper" />
           <button
             type="button"

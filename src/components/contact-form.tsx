@@ -42,7 +42,7 @@ export function ContactForm() {
 
   if (sent) {
     return (
-      <div className="flex min-h-[26rem] flex-col justify-between border border-line bg-card p-8 md:p-10">
+      <div className="flex min-h-104 flex-col justify-between border border-line bg-card p-8 md:p-10">
         <div>
           <p className="eyebrow text-crimson">Request received</p>
           <h3 className="display mt-6 text-[clamp(1.9rem,3.2vw,2.6rem)]">

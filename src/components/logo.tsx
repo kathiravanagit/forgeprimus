@@ -38,7 +38,7 @@ export function Logo({ tone = "ink", className, href = "/" }: LogoProps) {
     >
       <LogoMark
         className={cn(
-          "h-[22px] w-[22px] shrink-0 transition-transform duration-700 ease-out group-hover:rotate-90",
+          "h-5.5 w-5.5 shrink-0 transition-transform duration-700 ease-out group-hover:rotate-90",
           ink ? "text-crimson" : "text-crimson",
         )}
       />
