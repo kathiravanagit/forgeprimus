@@ -8,7 +8,7 @@ export default function NotFound() {
       <div className="container-x grid w-full gap-10 py-20 lg:grid-cols-12">
         <div className="lg:col-span-7">
           <p className="eyebrow flex items-center gap-3 text-crimson">
-            <LogoMark className="h-3 w-3" /> 404 — Not found
+            <LogoMark className="h-3 w-3" /> 404 - Not found
           </p>
           <h1 className="display mt-6 text-[clamp(2.6rem,6vw,5.4rem)]">
             This page never

@@ -115,7 +115,7 @@ export function GrowthSystem({ className }: { className?: string }) {
 
       <div
         role="img"
-        aria-label="A diagram of six connected services — search visibility, automation and analytics, performance ads, lead nurturing, brand and content, and a conversion website — built around your business goals."
+        aria-label="A diagram of six connected services - search visibility, automation and analytics, performance ads, lead nurturing, brand and content, and a conversion website - built around your business goals."
         className="relative z-10 px-2 py-3 sm:px-4"
       >
         <svg viewBox="0 0 620 560" className="h-auto w-full" aria-hidden="true">

@@ -240,7 +240,7 @@ export const process = [
 export const testimonials = [
   {
     quote:
-      "They asked better questions in the first week than our last agency asked in a year. The content finally sounds like me — and it books calls.",
+      "They asked better questions in the first week than our last agency asked in a year. The content finally sounds like me - and it books calls.",
     name: "Ananya R.",
     role: "Founder, skincare brand",
   },
@@ -277,6 +277,6 @@ export const faqs = [
   },
   {
     q: "What does a strategy call involve?",
-    a: "Thirty minutes, no deck. We ask about the business, look at what you have published, and tell you honestly whether we are the right fit — and what we would do first.",
+    a: "Thirty minutes, no deck. We ask about the business, look at what you have published, and tell you honestly whether we are the right fit - and what we would do first.",
   },
 ];

@@ -103,7 +103,7 @@ export function FunnelLeak({ className }: { className?: string }) {
       </div>
 
       <p className="relative z-10 mt-7 border-t border-paper/10 pt-5 text-[0.62rem] leading-relaxed text-paper/50">
-        A simple picture of common bottlenecks — not client data. Your growth
+        A simple picture of common bottlenecks - not client data. Your growth
         audit maps where your own funnel loses customers.
       </p>
     </div>

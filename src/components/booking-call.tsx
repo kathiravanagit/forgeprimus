@@ -153,7 +153,7 @@ export function BookingCall() {
   };
 
   const bookingWhatsApp = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(
-    `Hi ForgePrimus, I've booked a strategy call for ${longDate(selectedDate)} at ${selectedTime} IST (${callType}) about ${service}. — ${name}`,
+    `Hi ForgePrimus, I've booked a strategy call for ${longDate(selectedDate)} at ${selectedTime} IST (${callType}) about ${service}. - ${name}`,
   )}`;
 
   const downloadCalendar = () => {

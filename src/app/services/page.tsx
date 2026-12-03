@@ -9,7 +9,7 @@ import { services } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Digital marketing and personal branding services from ForgePrimus — branding, content, video, shoots, social media, analytics, growth plans and websites.",
+    "Digital marketing and personal branding services from ForgePrimus - branding, content, video, shoots, social media, analytics, growth plans and websites.",
 };
 
 const packages = [
@@ -17,7 +17,7 @@ const packages = [
     n: "01",
     title: "Starter",
     meta: "One-time project",
-    body: "A good first step. We build one thing properly — your brand, your website, or a launch content plan.",
+    body: "A good first step. We build one thing properly - your brand, your website, or a launch content plan.",
     items: [
       "Brand or website project",
       "Clear scope and timeline",
@@ -158,7 +158,7 @@ export default function ServicesPage() {
               index="Engagements"
               label="How to start"
               title="Three ways to work together."
-              intro="Not fixed packages — starting points. The exact scope is written after the first call, once we know what your business actually needs."
+              intro="Not fixed packages - starting points. The exact scope is written after the first call, once we know what your business actually needs."
             />
           </Reveal>
 

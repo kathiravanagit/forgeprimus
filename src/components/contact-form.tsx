@@ -46,7 +46,7 @@ export function ContactForm() {
         <div>
           <p className="eyebrow text-crimson">Request received</p>
           <h3 className="display mt-6 text-[clamp(1.9rem,3.2vw,2.6rem)]">
-            Thank you — we&apos;ll take it from here.
+            Thank you - we&apos;ll take it from here.
           </h3>
           <p className="lede mt-5 max-w-md">
             We read every enquiry ourselves and reply within one working day.
@@ -219,7 +219,7 @@ export function ContactForm() {
           </span>
         </button>
         <p className="max-w-xs text-[0.68rem] leading-relaxed tracking-[0.02em] text-ink/60">
-          We reply within one working day. No lists, no sequences — a person
+          We reply within one working day. No lists, no sequences - a person
           writes back.
         </p>
       </div>

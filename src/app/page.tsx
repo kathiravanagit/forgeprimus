@@ -48,7 +48,7 @@ export default function HomePage() {
               <div className="mt-8 flex flex-col gap-8 sm:flex-row sm:items-end sm:justify-between">
                 <p className="lede max-w-[36ch]">
                   ForgePrimus is a digital marketing and personal branding
-                  studio for people with real expertise — and something worth
+                  studio for people with real expertise - and something worth
                   saying.
                 </p>
                 <div className="flex shrink-0 flex-col gap-3">
@@ -157,7 +157,7 @@ export default function HomePage() {
                 {
                   k: "01",
                   t: "A position you can defend",
-                  b: "We find the sharpest true thing about you and build the story around it. Not a niche, not a slogan — a point of view your customer can repeat.",
+                  b: "We find the sharpest true thing about you and build the story around it. Not a niche, not a slogan - a point of view your customer can repeat.",
                 },
                 {
                   k: "02",

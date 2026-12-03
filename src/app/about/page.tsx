@@ -53,7 +53,7 @@ const areas = [
   },
   {
     role: "Content & production",
-    b: "Posts, videos, edits, sound and motion — the work that actually gets published.",
+    b: "Posts, videos, edits, sound and motion - the work that actually gets published.",
   },
   {
     role: "Growth & analytics",
@@ -71,7 +71,7 @@ export default function AboutPage() {
           "We build brands",
           { text: "people remember.", accent: true },
         ]}
-        intro="ForgePrimus is a digital marketing and personal branding studio in Pondicherry. We work with founders and experts who have earned the right to be known — and want their online presence to catch up with the business."
+        intro="ForgePrimus is a digital marketing and personal branding studio in Pondicherry. We work with founders and experts who have earned the right to be known - and want their online presence to catch up with the business."
         meta={[
           { label: "Founded", value: "2026" },
           { label: "Team", value: "Six" },
@@ -92,7 +92,7 @@ export default function AboutPage() {
               <p className="eyebrow text-crimson">A note from the studio</p>
               <p className="display mt-6 text-[clamp(1.6rem,2.8vw,2.4rem)] leading-[1.18]">
                 Most agencies sell you output. We would rather sell you a
-                position — then make the output impossible to ignore.
+                position - then make the output impossible to ignore.
               </p>
               <div className="mt-7 space-y-5 text-[0.92rem] leading-[1.8] text-ink/70">
                 <p>
@@ -213,7 +213,7 @@ export default function AboutPage() {
       <section className="container-x py-20 md:py-24">
         <Reveal className="flex flex-wrap items-center justify-between gap-6 border-b border-line pb-8">
           <p className="max-w-xl text-[1.05rem] leading-[1.75] text-ink/72">
-            Want the longer version? Ask us on the call — we will happily talk
+            Want the longer version? Ask us on the call - we will happily talk
             about what we are good at and what we are not.
           </p>
           <Link

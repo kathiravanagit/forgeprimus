@@ -29,7 +29,7 @@ const steps = [
   {
     n: "03",
     t: "We tell you what we would change",
-    b: "No pitch deck on the first call. We look at what exists and say what we would do first — even if that is not us.",
+    b: "No pitch deck on the first call. We look at what exists and say what we would do first - even if that is not us.",
   },
 ];
 
@@ -59,7 +59,7 @@ export default function ContactPage() {
             </h2>
             <p className="lede mt-4 max-w-xl">
               Calls run every day between 7:00 and 10:00 pm IST, in 30-minute
-              slots. Choose Google Meet or a phone call — whichever is easier.
+              slots. Choose Google Meet or a phone call - whichever is easier.
             </p>
           </Reveal>
           <Reveal className="mt-10" delay={0.05}>
@@ -190,7 +190,7 @@ export default function ContactPage() {
               The things people ask first.
             </h2>
             <p className="lede mt-4">
-              Anything else, ask on WhatsApp — a person answers, not a bot.
+              Anything else, ask on WhatsApp - a person answers, not a bot.
             </p>
           </Reveal>
           <Reveal className="lg:col-span-7 lg:col-start-6" delay={0.06}>
