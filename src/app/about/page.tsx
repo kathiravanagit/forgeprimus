@@ -6,6 +6,7 @@ import { GrowthSystem } from "@/components/growth-system";
 import { PageHero } from "@/components/page-hero";
 import { Reveal } from "@/components/reveal";
 import { SectionHead } from "@/components/section-head";
+import Footer from "@/components/footer";
 import { site, stats } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -226,6 +227,7 @@ export default function AboutPage() {
       </section>
 
       <CtaBand kicker="Work with us" title="A short list. A long relationship." />
+      <Footer />
     </>
   );
 }

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import { SiteNav } from "@/components/site-nav";
+import { SiteFooter } from "@/components/site-footer";
 import { SmoothScroll } from "@/components/smooth-scroll";
 import { StickyWhatsApp } from "@/components/sticky-whatsapp";
 import { site } from "@/lib/site";
@@ -76,6 +77,7 @@ export default function RootLayout({
         <main id="main" className="flex-1">
           {children}
         </main>
+        <SiteFooter />
         <StickyWhatsApp />
         <div className="paper-noise" aria-hidden="true" />
       </body>
