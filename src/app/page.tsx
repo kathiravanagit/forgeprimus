@@ -13,7 +13,6 @@ import {
   services,
   site,
   stats,
-  testimonials,
 } from "@/lib/site";
 
 export default function HomePage() {
@@ -273,53 +272,6 @@ export default function HomePage() {
 
         <div className="mt-12">
           <ServiceIndex services={services} />
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="container-x py-20 md:py-28">
-        <Reveal>
-          <p className="eyebrow flex items-center gap-3 text-ink/60">
-            <span className="text-crimson">04</span>
-            <span className="h-px w-6 bg-line-strong" />
-            In their words
-          </p>
-        </Reveal>
-
-        <div className="mt-10 grid gap-10 lg:grid-cols-12">
-          <Reveal className="lg:col-span-7">
-            <blockquote>
-              <p className="display text-[clamp(1.7rem,3.2vw,2.9rem)] leading-[1.15]">
-                <span className="text-crimson">“</span>
-                {testimonials[0].quote}
-                <span className="text-crimson">”</span>
-              </p>
-              <footer className="mt-8 flex items-center gap-3">
-                <span className="h-px w-10 bg-crimson" />
-                <span className="text-[0.7rem] tracking-[0.1em] uppercase">
-                  {testimonials[0].name}
-                </span>
-                <span className="text-[0.7rem] text-ink/60">
-                  {testimonials[0].role}
-                </span>
-              </footer>
-            </blockquote>
-          </Reveal>
-
-          <div className="flex flex-col gap-8 lg:col-span-4 lg:col-start-9">
-            {testimonials.slice(1).map((item, i) => (
-              <Reveal key={item.name} delay={0.08 + i * 0.06}>
-                <blockquote className="border-t border-line pt-5">
-                  <p className="text-[0.9rem] leading-[1.75] text-ink/72">
-                    “{item.quote}”
-                  </p>
-                  <footer className="mt-4 text-[0.62rem] tracking-[0.12em] uppercase text-ink/60">
-                    {item.name} · {item.role}
-                  </footer>
-                </blockquote>
-              </Reveal>
-            ))}
-          </div>
         </div>
       </section>
 

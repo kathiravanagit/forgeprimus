@@ -6,7 +6,6 @@ import { FaqList } from "@/components/faq-list";
 import { Marquee } from "@/components/marquee";
 import { PageHero } from "@/components/page-hero";
 import { Reveal } from "@/components/reveal";
-import { SectionHead } from "@/components/section-head";
 import { booking, site, whatsappHref } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -14,24 +13,6 @@ export const metadata: Metadata = {
   description:
     "Book a free 30-minute strategy call with ForgePrimus, or send a short brief. We reply within one working day.",
 };
-
-const steps = [
-  {
-    n: "01",
-    t: "Pick a time",
-    b: "Choose a date and a 30-minute slot between 7:00 and 10:00 pm IST, any day of the week.",
-  },
-  {
-    n: "02",
-    t: "Tell us the short version",
-    b: "Who you are, what you sell, and what you want to be known for. Two or three sentences is plenty.",
-  },
-  {
-    n: "03",
-    t: "We tell you what we would change",
-    b: "No pitch deck on the first call. We look at what exists and say what we would do first - even if that is not us.",
-  },
-];
 
 export default function ContactPage() {
   return (
@@ -150,35 +131,6 @@ export default function ContactPage() {
               </div>
             </Reveal>
           </aside>
-        </div>
-      </section>
-
-      <section className="border-b border-line bg-paper-deep/35">
-        <div className="container-x py-20 md:py-24">
-          <Reveal>
-            <SectionHead
-              index="After this"
-              label="What happens next"
-              title="No funnel. Three steps."
-              intro="We keep the process short because the work is the point, not the sales choreography."
-            />
-          </Reveal>
-
-          <div className="mt-12 grid gap-8 md:grid-cols-3">
-            {steps.map((step, i) => (
-              <Reveal key={step.n} delay={i * 0.06}>
-                <div className="border-t border-line pt-5">
-                  <p className="text-[0.58rem] tracking-[0.18em] text-crimson">
-                    {step.n}
-                  </p>
-                  <h3 className="display mt-3 text-[1.2rem]">{step.t}</h3>
-                  <p className="mt-2.5 text-[0.82rem] leading-[1.75] text-ink/66">
-                    {step.b}
-                  </p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
         </div>
       </section>
 

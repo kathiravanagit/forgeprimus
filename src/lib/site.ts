@@ -207,27 +207,6 @@ export const differentiators = [
   },
 ];
 
-export const testimonials = [
-  {
-    quote:
-      "They asked better questions in the first week than our last agency asked in a year. The content finally sounds like me - and it books calls.",
-    name: "Ananya R.",
-    role: "Founder, skincare brand",
-  },
-  {
-    quote:
-      "ForgePrimus gave us a clear position, not a posting schedule. The work finally sounds like one brand instead of five.",
-    name: "Daniel K.",
-    role: "Partner, architecture studio",
-  },
-  {
-    quote:
-      "The only team we have worked with that treats a content calendar like a business plan.",
-    name: "Meera S.",
-    role: "Director, wellness clinic",
-  },
-];
-
 export const faqs = [
   {
     q: "Who do you usually work with?",
