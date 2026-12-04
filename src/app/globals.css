@@ -454,18 +454,24 @@
   }
 }
 
-@keyframes orbit-spin {
-  to {
-    transform: rotate(360deg);
+@keyframes orbit-breathe {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.55;
   }
 }
-.orbit-spin {
-  animation: orbit-spin 46s linear infinite;
+.orbit-breathe {
+  animation: orbit-breathe 8s ease-in-out infinite;
   transform-box: view-box;
   transform-origin: center;
 }
-.orbit-spin-reverse {
-  animation: orbit-spin 62s linear infinite reverse;
+.orbit-breathe-reverse {
+  animation: orbit-breathe 10s ease-in-out infinite reverse;
   transform-box: view-box;
   transform-origin: center;
 }
@@ -503,8 +509,8 @@
 @media (prefers-reduced-motion: reduce) {
   .marquee-track,
   .spin-slow,
-  .orbit-spin,
-  .orbit-spin-reverse,
+  .orbit-breathe,
+  .orbit-breathe-reverse,
   .hub-pulse,
   .node-pulse,
   .wa-halo::before {

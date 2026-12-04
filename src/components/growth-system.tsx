@@ -136,7 +136,7 @@ export function GrowthSystem({ className }: { className?: string }) {
           </defs>
 
           {/* Rotation rings */}
-          <g className="orbit-spin">
+          <g className="orbit-breathe">
             <circle
               cx="310"
               cy="280"
@@ -149,7 +149,7 @@ export function GrowthSystem({ className }: { className?: string }) {
             <circle cx="310" cy="42" r="3.4" fill="#c8102e" />
             <circle cx="548" cy="280" r="2.4" fill="rgba(232,220,200,0.5)" />
           </g>
-          <g className="orbit-spin-reverse">
+          <g className="orbit-breathe-reverse">
             <circle
               cx="310"
               cy="280"
