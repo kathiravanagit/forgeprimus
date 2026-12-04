@@ -72,7 +72,7 @@ export default function HomePage() {
                 aria-hidden="true"
                 className="absolute inset-0 translate-x-3 translate-y-3 border border-crimson/45"
               />
-              <GrowthSystem />
+              <GrowthSystem className="w-full" />
             </div>
           </div>
         </div>

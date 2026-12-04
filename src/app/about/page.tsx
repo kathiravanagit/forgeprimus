@@ -85,7 +85,7 @@ export default function AboutPage() {
       <section className="container-x py-20 md:py-28">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
           <Reveal className="lg:col-span-6">
-            <GrowthSystem />
+            <GrowthSystem className="w-full" />
           </Reveal>
 
           <div className="lg:col-span-5 lg:col-start-8">
