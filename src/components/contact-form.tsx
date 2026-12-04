@@ -2,9 +2,11 @@
 
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
-import { services, site, whatsappHref } from "@/lib/site";
+import { site, whatsappHref } from "@/lib/site";
 
 type Errors = Partial<Record<"name" | "email" | "message", string>>;
+
+const CORE_SERVICES = ["Personal Branding", "Digital Marketing"];
 
 function GoogleFormLink() {
   return (
@@ -25,14 +27,16 @@ function GoogleFormLink() {
 export function ContactForm() {
   const searchParams = useSearchParams();
   const requestedService = searchParams.get("service") ?? "";
-  const matchedService = services.find(
-    (item) => item.title.toLowerCase() === requestedService.toLowerCase(),
+  const coreMatch = CORE_SERVICES.find(
+    (item) => item.toLowerCase() === requestedService.toLowerCase(),
+  );
+  // Every other service on the site is delivered under digital marketing, so a
+  // link from those pages still lands with a usable selection.
+  const [service, setService] = useState(
+    coreMatch ?? (requestedService ? "Digital Marketing" : ""),
   );
   const [errors, setErrors] = useState<Errors>({});
   const [sent, setSent] = useState(false);
-  const [service, setService] = useState(
-    matchedService ? matchedService.title : requestedService,
-  );
 
   const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -190,13 +194,6 @@ export function ContactForm() {
           </option>
           <option value="Personal Branding">Personal Branding</option>
           <option value="Digital Marketing">Digital Marketing</option>
-          {services
-            .filter((item) => item.slug !== "personal-branding")
-            .map((item) => (
-              <option key={item.slug} value={item.title}>
-                {item.title}
-              </option>
-            ))}
           <option value="Not sure yet">Not sure yet</option>
         </select>
       </div>
