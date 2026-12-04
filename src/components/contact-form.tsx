@@ -2,9 +2,33 @@
 
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
-import { services, whatsappHref } from "@/lib/site";
+import {
+  googleFormMessage,
+  services,
+  site,
+  whatsappHref,
+} from "@/lib/site";
 
 type Errors = Partial<Record<"name" | "email" | "message", string>>;
+
+function ExternalLinkIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      className="h-4 w-4"
+    >
+      <path d="M15 3h6v6" />
+      <path d="M10 14 21 3" />
+      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+    </svg>
+  );
+}
 
 export function ContactForm() {
   const searchParams = useSearchParams();
@@ -18,8 +42,6 @@ export function ContactForm() {
     matchedService ? matchedService.title : requestedService,
   );
 
-  // TODO: connect this to the Google Form (or a Sheet endpoint) once the
-  // client supplies the link. Keep the field names aligned with the form.
   const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const data = new FormData(event.currentTarget);
@@ -71,6 +93,23 @@ export function ContactForm() {
             Send another
           </button>
         </div>
+        {site.googleFormUrl ? (
+          <div className="mt-8 border-t border-line pt-6">
+            <p className="eyebrow text-crimson">After WhatsApp</p>
+            <p className="mt-3 max-w-sm text-[0.85rem] leading-relaxed text-ink/70">
+              {googleFormMessage}
+            </p>
+            <a
+              href={site.googleFormUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-ghost mt-4"
+            >
+              <ExternalLinkIcon />
+              Fill the Google Form
+            </a>
+          </div>
+        ) : null}
       </div>
     );
   }
@@ -223,6 +262,26 @@ export function ContactForm() {
           writes back.
         </p>
       </div>
+
+      {site.googleFormUrl ? (
+        <div className="mt-8 border border-line bg-card p-6 sm:col-span-2 md:p-7">
+          <p className="eyebrow text-crimson">Prefer a form?</p>
+          <div className="mt-3 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <p className="max-w-sm text-[0.85rem] leading-relaxed text-ink/70">
+              {googleFormMessage}
+            </p>
+            <a
+              href={site.googleFormUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-ghost shrink-0"
+            >
+              <ExternalLinkIcon />
+              Fill the Google Form
+            </a>
+          </div>
+        </div>
+      ) : null}
     </form>
   );
 }

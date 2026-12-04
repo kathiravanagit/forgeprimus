@@ -32,11 +32,12 @@ npm start
 
 ## Things to replace before launch
 
-1. **Google Form** — set `site.googleFormUrl` in `src/lib/site.ts`. It is appended
-   to the WhatsApp message automatically.
+1. **Google Form** — `site.googleFormUrl` in `src/lib/site.ts` points at the live
+   form and is linked below the contact form and in the success state.
 2. **Contact form** — the form validates in the browser and shows a success
-   state, but does not send anywhere yet. Wire `ContactForm` in
-   `src/components/contact-form.tsx` to a Sheet endpoint or form service.
+   state that links to WhatsApp and the Google Form, but does not post anywhere
+   yet. Wire `ContactForm` in `src/components/contact-form.tsx` to a Sheet
+   endpoint or form service.
 3. **Booking calendar** — confirms in the UI, offers an `.ics` download and a
    WhatsApp confirmation. Connect it to a real calendar/booking backend before
    launch.

@@ -8,9 +8,9 @@ export const site = {
   whatsappNumber: "919003773691",
   whatsappMessage:
     "Hi ForgePrimus, I'd like to discuss a growth strategy for my business.",
-  // TODO: paste the Google Form URL here once it is ready. It is appended to
-  // the WhatsApp message and used by the contact page.
-  googleFormUrl: "",
+  // Appended to the WhatsApp message and linked below the contact form.
+  googleFormUrl:
+    "https://docs.google.com/forms/d/e/1FAIpQLSe20HGkOHE1tBnVJBwSLItGYvcSZJBPq4RFaYTps6Y9fSIl9g/viewform",
   email: "forgeprimus@gmail.com",
   location: "Pondicherry",
   bookingLabel: "Book your strategy call",
@@ -29,10 +29,11 @@ export const nav = [
   { label: "Contact", href: "/contact" },
 ];
 
+export const googleFormMessage =
+  "Fill this Google Form to connect with us. We'll reach out to you.";
+
 export const whatsappHref = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(
-  site.googleFormUrl
-    ? `${site.whatsappMessage}\n\nStrategy call form: ${site.googleFormUrl}`
-    : site.whatsappMessage,
+  site.whatsappMessage,
 )}`;
 
 export const booking = {
