@@ -29,9 +29,6 @@ export const nav = [
   { label: "Contact", href: "/contact" },
 ];
 
-export const googleFormMessage =
-  "Fill this Google Form to connect with us. We'll reach out to you.";
-
 export const whatsappHref = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(
   site.whatsappMessage,
 )}`;

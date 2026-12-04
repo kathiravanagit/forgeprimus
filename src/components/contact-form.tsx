@@ -2,31 +2,20 @@
 
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
-import {
-  googleFormMessage,
-  services,
-  site,
-  whatsappHref,
-} from "@/lib/site";
+import { services, site, whatsappHref } from "@/lib/site";
 
 type Errors = Partial<Record<"name" | "email" | "message", string>>;
 
-function ExternalLinkIcon() {
+function GoogleFormLink() {
   return (
-    <svg
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth={2}
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-      className="h-4 w-4"
+    <a
+      href={site.googleFormUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="font-bold text-ink underline decoration-crimson/50 underline-offset-4 transition-colors hover:text-crimson hover:decoration-crimson"
     >
-      <path d="M15 3h6v6" />
-      <path d="M10 14 21 3" />
-      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-    </svg>
+      Google Form <span aria-hidden="true">↗</span>
+    </a>
   );
 }
 
@@ -96,18 +85,10 @@ export function ContactForm() {
         {site.googleFormUrl ? (
           <div className="mt-8 border-t border-line pt-6">
             <p className="eyebrow text-crimson">After WhatsApp</p>
-            <p className="mt-3 max-w-sm text-[0.85rem] leading-relaxed text-ink/70">
-              {googleFormMessage}
+            <p className="mt-3 max-w-md text-[0.85rem] leading-relaxed text-ink/70">
+              Fill this <GoogleFormLink /> to connect with us. We&apos;ll reach
+              out to you.
             </p>
-            <a
-              href={site.googleFormUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-ghost mt-4"
-            >
-              <ExternalLinkIcon />
-              Fill the Google Form
-            </a>
           </div>
         ) : null}
       </div>
@@ -266,20 +247,10 @@ export function ContactForm() {
       {site.googleFormUrl ? (
         <div className="mt-8 border border-line bg-card p-6 sm:col-span-2 md:p-7">
           <p className="eyebrow text-crimson">Prefer a form?</p>
-          <div className="mt-3 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-            <p className="max-w-sm text-[0.85rem] leading-relaxed text-ink/70">
-              {googleFormMessage}
-            </p>
-            <a
-              href={site.googleFormUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-ghost shrink-0"
-            >
-              <ExternalLinkIcon />
-              Fill the Google Form
-            </a>
-          </div>
+          <p className="mt-3 max-w-md text-[0.85rem] leading-relaxed text-ink/70">
+            Fill this <GoogleFormLink /> to connect with us. We&apos;ll reach
+            out to you.
+          </p>
         </div>
       ) : null}
     </form>
