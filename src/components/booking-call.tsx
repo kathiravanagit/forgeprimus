@@ -153,7 +153,7 @@ export function BookingCall() {
   };
 
   const bookingWhatsApp = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(
-    `Hi ForgePrimus, I've booked a strategy call for ${longDate(selectedDate)} at ${selectedTime} IST (${callType}) about ${service}. - ${name}`,
+    `Hi Forgexmedia, I've booked a strategy call for ${longDate(selectedDate)} at ${selectedTime} IST (${callType}) about ${service}. - ${name}`,
   )}`;
 
   const downloadCalendar = () => {
@@ -179,14 +179,14 @@ export function BookingCall() {
     const ics = [
       "BEGIN:VCALENDAR",
       "VERSION:2.0",
-      "PRODID:-//ForgePrimus//Strategy Call//EN",
+      "PRODID:-//Forgexmedia//Strategy Call//EN",
       "CALSCALE:GREGORIAN",
       "BEGIN:VEVENT",
-      `UID:${Date.now()}@forgeprimus`,
+      `UID:${Date.now()}@forgexmedia`,
       `DTSTAMP:${stamp}`,
       `DTSTART;TZID=${booking.timezone}:${start}`,
       `DTEND;TZID=${booking.timezone}:${end}`,
-      "SUMMARY:ForgePrimus strategy call",
+      "SUMMARY:Forgexmedia strategy call",
       `DESCRIPTION:30-minute strategy call (${callType}) about ${service}.`,
       `LOCATION:${callType}`,
       "END:VEVENT",
@@ -198,7 +198,7 @@ export function BookingCall() {
     );
     const link = document.createElement("a");
     link.href = url;
-    link.download = "forgeprimus-strategy-call.ics";
+    link.download = "forgexmedia-strategy-call.ics";
     link.click();
     URL.revokeObjectURL(url);
   };

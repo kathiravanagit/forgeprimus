@@ -6,7 +6,7 @@ export function StickyWhatsApp() {
       href={whatsappHref}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat with ForgePrimus on WhatsApp"
+      aria-label="Chat with Forgexmedia on WhatsApp"
       className="group fixed right-4 bottom-4 z-70 flex items-center gap-0 md:right-6 md:bottom-6"
     >
       <span className="pointer-events-none hidden max-w-0 items-center overflow-hidden bg-ink py-3.5 pr-0 text-[0.6rem] font-bold tracking-[0.16em] whitespace-nowrap text-paper uppercase opacity-0 transition-all duration-500 group-hover:max-w-44 group-hover:pr-4 group-hover:opacity-100 md:flex">

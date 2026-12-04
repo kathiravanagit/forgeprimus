@@ -20,7 +20,7 @@ export function CtaBand({
   return (
     <section className="relative">
       <Marquee
-        items={[word, "ForgePrimus Digital Marketing", "Book a call"]}
+        items={[word, "Forgexmedia Digital Marketing", "Book a call"]}
         tone="crimson"
         compact
       />

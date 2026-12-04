@@ -45,7 +45,7 @@ export default function HomePage() {
 
               <div className="mt-8 flex flex-col gap-8 sm:flex-row sm:items-end sm:justify-between">
                 <p className="lede max-w-[36ch]">
-                  ForgePrimus is a digital marketing and personal branding
+                  Forgexmedia is a digital marketing and personal branding
                   studio for people with real expertise - and something worth
                   saying.
                 </p>
@@ -73,12 +73,6 @@ export default function HomePage() {
                 className="absolute inset-0 translate-x-3 translate-y-3 border border-crimson/45"
               />
               <GrowthSystem />
-              <div className="absolute -top-5 -left-4 hidden border border-line bg-card px-4 py-3 shadow-[0_1px_0_rgba(17,17,17,0.04)] md:block">
-                <p className="display text-[1.7rem] leading-none">30 min</p>
-                <p className="mt-1 text-[0.5rem] tracking-[0.18em] uppercase text-ink/62">
-                  Free strategy call
-                </p>
-              </div>
             </div>
           </div>
         </div>
@@ -126,7 +120,7 @@ export default function HomePage() {
         <Reveal>
           <SectionHead
             index="01"
-            label="Why ForgePrimus"
+            label="Why Forgexmedia"
             title={
               <>
                 Why brands

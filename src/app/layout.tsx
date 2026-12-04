@@ -24,10 +24,10 @@ const dmSans = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://forgeprimus.com"),
+  metadataBase: new URL("https://forgexmedia.com"),
   title: {
-    default: "ForgePrimus - Digital marketing & personal branding",
-    template: "%s - ForgePrimus",
+    default: "Forgexmedia - Digital marketing & personal branding",
+    template: "%s - Forgexmedia",
   },
   description: site.description,
   keywords: [
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     "Pondicherry",
   ],
   openGraph: {
-    title: "ForgePrimus - Digital marketing & personal branding",
+    title: "Forgexmedia - Digital marketing & personal branding",
     description: site.description,
     type: "website",
     locale: "en_IN",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ForgePrimus - Digital marketing & personal branding",
+    title: "Forgexmedia - Digital marketing & personal branding",
     description: site.description,
   },
 };

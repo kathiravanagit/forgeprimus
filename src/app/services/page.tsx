@@ -8,7 +8,7 @@ import { services } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Digital marketing and personal branding services from ForgePrimus - branding, content, video, shoots, social media, analytics, marketing plans and websites.",
+    "Digital marketing and personal branding services from Forgexmedia - branding, content, video, shoots, social media, analytics, marketing plans and websites.",
 };
 
 export default function ServicesPage() {

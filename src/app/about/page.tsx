@@ -12,7 +12,7 @@ import { site, stats } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "ForgePrimus is a digital marketing and personal branding studio in Pondicherry. Strategy, content and measurement under one roof.",
+    "Forgexmedia is a digital marketing and personal branding studio in Pondicherry. Strategy, content and measurement under one roof.",
 };
 
 const principles = [
@@ -72,7 +72,7 @@ export default function AboutPage() {
           "We build brands",
           { text: "people remember.", accent: true },
         ]}
-        intro="ForgePrimus is a digital marketing and personal branding studio in Pondicherry. We work with founders and experts who have earned the right to be known - and want their online presence to catch up with the business."
+        intro="Forgexmedia is a digital marketing and personal branding studio in Pondicherry. We work with founders and experts who have earned the right to be known - and want their online presence to catch up with the business."
         meta={[
           { label: "Founded", value: "2026" },
           { label: "Team", value: "Six" },
@@ -97,7 +97,7 @@ export default function AboutPage() {
               </p>
               <div className="mt-7 space-y-5 text-[0.92rem] leading-[1.8] text-ink/70">
                 <p>
-                  ForgePrimus began with a simple frustration: talented founders
+                  Forgexmedia began with a simple frustration: talented founders
                   were publishing constantly and still being described by their
                   job title. The content was not the problem. The absence of a
                   clear, defensible point of view was.
@@ -116,7 +116,7 @@ export default function AboutPage() {
               <div className="mt-8 flex items-center gap-3 border-t border-line pt-5">
                 <span className="h-9 w-9 bg-crimson" aria-hidden="true" />
                 <div>
-                  <p className="text-[0.78rem]">The ForgePrimus studio</p>
+                  <p className="text-[0.78rem]">The Forgexmedia studio</p>
                   <p className="text-[0.62rem] tracking-[0.1em] uppercase text-ink/58">
                     Strategy · Content · Growth
                   </p>

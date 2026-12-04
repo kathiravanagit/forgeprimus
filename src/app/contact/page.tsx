@@ -12,7 +12,7 @@ import { booking, site, whatsappHref } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Book a free 30-minute strategy call with ForgePrimus, or send a short brief. We reply within one working day.",
+    "Book a free 30-minute strategy call with Forgexmedia, or send a short brief. We reply within one working day.",
 };
 
 export default function ContactPage() {
@@ -158,7 +158,7 @@ export default function ContactPage() {
           "Personal branding",
           "Content",
           "Video",
-          "ForgePrimus",
+          "Forgexmedia",
         ]}
         tone="ink"
       />

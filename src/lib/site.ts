@@ -1,17 +1,17 @@
 export const site = {
-  name: "ForgePrimus",
-  legal: "ForgePrimus Digital Marketing",
+  name: "Forgexmedia",
+  legal: "Forgexmedia Digital Marketing",
   tagline: "Digital marketing & personal branding",
   description:
-    "ForgePrimus is a digital marketing and personal branding studio for founders, experts and small teams that want to grow online.",
+    "Forgexmedia is a digital marketing and personal branding studio for founders, experts and small teams that want to grow online.",
   phoneDisplay: "+91 90037 73691",
   whatsappNumber: "919003773691",
   whatsappMessage:
-    "Hi ForgePrimus, I'd like to discuss a growth strategy for my business.",
+    "Hi Forgexmedia, I'd like to discuss a growth strategy for my business.",
   // Appended to the WhatsApp message and linked below the contact form.
   googleFormUrl:
     "https://docs.google.com/forms/d/e/1FAIpQLSe20HGkOHE1tBnVJBwSLItGYvcSZJBPq4RFaYTps6Y9fSIl9g/viewform",
-  email: "forgeprimus@gmail.com",
+  email: "forgexmedia@gmail.com",
   location: "Pondicherry",
   bookingLabel: "Book your strategy call",
   copyrightYear: 2026,

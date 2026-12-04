@@ -1,4 +1,4 @@
-# ForgePrimus — digital marketing & personal branding
+# Forgexmedia — digital marketing & personal branding
 
 A four-page marketing site built with Next.js 16 (App Router), Tailwind CSS 4,
 shadcn/ui primitives, GSAP + ScrollTrigger and Lenis.
@@ -43,7 +43,7 @@ npm start
    launch.
 4. **Email + socials** — `site.email` and `site.socials` are placeholders.
 5. **Domain** — `metadataBase` in `src/app/layout.tsx` points at
-   `forgeprimus.com`; update it to the live domain.
+   `forgexmedia.com`; update it to the live domain.
 6. **Testimonials** — sample copy. Replace with approved client quotes before
    launch.
 

@@ -107,7 +107,7 @@ export function SiteFooter() {
         className="pointer-events-none relative z-0 -mt-4 flex select-none items-end justify-center overflow-hidden md:-mt-10"
       >
         <span className="display block bg-linear-to-b from-paper/14 to-paper/0 bg-clip-text text-[12vw] leading-[0.95] tracking-[-0.06em] text-transparent">
-          FORGEPRIMUS
+          FORGEXMEDIA
         </span>
       </div>
 

@@ -77,7 +77,7 @@ export default function Footer() {
           className="mt-10 border-t border-line pt-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4"
         >
           <p className="text-[0.68rem] tracking-[0.12em] text-ink/50">
-            © {site.copyrightYear} ForgePrimus Digital Marketing.
+            © {site.copyrightYear} Forgexmedia Digital Marketing.
           </p>
           <p className="text-[0.68rem] tracking-[0.12em] text-ink/50">
             All rights reserved.

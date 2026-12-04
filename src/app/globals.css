@@ -516,6 +516,17 @@
   animation: node-pulse 3.2s ease-in-out infinite;
 }
 
+@keyframes card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .marquee-track,
   .spin-slow,
@@ -523,7 +534,8 @@
   .orbit-breathe-reverse,
   .hub-pulse,
   .node-pulse,
-  .wa-halo::before {
+  .wa-halo::before,
+  [class*="animate-\\[card-enter"] {
     animation: none !important;
   }
   * {

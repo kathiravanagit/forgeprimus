@@ -29,7 +29,7 @@ export function Logo({ tone = "ink", className, href = "/" }: LogoProps) {
   return (
     <Link
       href={href}
-      aria-label="ForgePrimus Digital Marketing - home"
+      aria-label="Forgexmedia Digital Marketing - home"
       className={cn(
         "group inline-flex items-center gap-3",
         ink ? "text-ink" : "text-paper",
@@ -44,7 +44,7 @@ export function Logo({ tone = "ink", className, href = "/" }: LogoProps) {
       />
       <span className="flex flex-col leading-none">
         <span className="display text-[0.98rem] tracking-[0.08em] uppercase sm:text-[1.08rem]">
-          ForgePrimus
+          Forgexmedia
         </span>
         <span
           className={cn(
