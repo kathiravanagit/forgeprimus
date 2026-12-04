@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
 import { PageHero } from "@/components/page-hero";
+import Footer from "@/components/footer";
 import { services } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -116,6 +117,7 @@ export default function ServicesPage() {
         word="Choose a service"
         bookLabel="Book a free call"
       />
+      <Footer />
     </>
   );
 }

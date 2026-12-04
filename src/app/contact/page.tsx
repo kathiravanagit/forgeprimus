@@ -6,6 +6,7 @@ import { FaqList } from "@/components/faq-list";
 import { Marquee } from "@/components/marquee";
 import { PageHero } from "@/components/page-hero";
 import { Reveal } from "@/components/reveal";
+import Footer from "@/components/footer";
 import { booking, site, whatsappHref } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -161,6 +162,7 @@ export default function ContactPage() {
         ]}
         tone="ink"
       />
+      <Footer />
     </>
   );
 }
