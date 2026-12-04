@@ -12,12 +12,10 @@ function GoogleFormLink() {
       href={site.googleFormUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="group mx-1 inline-flex items-center gap-1.5 border border-crimson bg-crimson px-3 py-1.5 text-[0.85rem] leading-none font-bold tracking-[0.02em] text-[#fbf6ec] transition-colors hover:border-crimson-deep hover:bg-crimson-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+      className="inline-flex items-center gap-2 border border-crimson bg-crimson px-4 py-2.5 text-[0.85rem] leading-none font-bold tracking-[0.02em] text-[#fbf6ec] transition-colors hover:border-crimson-deep hover:bg-crimson-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
     >
       Google Form
-      <span className="arrow-move" aria-hidden="true">
-        ↗
-      </span>
+      <span aria-hidden="true">🔗</span>
     </a>
   );
 }
@@ -88,10 +86,16 @@ export function ContactForm() {
         {site.googleFormUrl ? (
           <div className="mt-8 border-t border-line pt-6">
             <p className="eyebrow text-crimson">After WhatsApp</p>
-            <p className="mt-4 max-w-lg text-[0.95rem] leading-[2.1] text-ink">
-              Fill this <GoogleFormLink /> to connect with us. We&apos;ll reach
-              out to you.
+            <p className="mt-4 max-w-lg text-[0.95rem] leading-[1.9] text-ink">
+              Hi! Thanks for messaging ForgePrimus.
             </p>
+            <p className="mt-1 max-w-lg text-[0.95rem] leading-[1.9] text-ink">
+              Fill this Google Form to connect with us. We&apos;ll reach out to
+              you.
+            </p>
+            <div className="mt-4">
+              <GoogleFormLink />
+            </div>
           </div>
         ) : null}
       </div>
@@ -257,10 +261,13 @@ export function ContactForm() {
             aria-hidden="true"
           />
           <p className="eyebrow text-crimson">Prefer a form?</p>
-          <p className="mt-4 max-w-xl text-[1.02rem] leading-[2.1] text-ink">
-            Fill this <GoogleFormLink /> to connect with us. We&apos;ll reach
-            out to you.
+          <p className="mt-4 max-w-xl text-[1.02rem] leading-[1.9] text-ink">
+            Fill this Google Form to connect with us. We&apos;ll reach out to
+            you.
           </p>
+          <div className="mt-4">
+            <GoogleFormLink />
+          </div>
         </div>
       ) : null}
     </form>
