@@ -7,7 +7,6 @@ import { Reveal } from "@/components/reveal";
 import { SectionHead } from "@/components/section-head";
 import { ServiceIndex } from "@/components/service-index";
 import { SplitHeading } from "@/components/split-heading";
-import Footer from "@/components/footer";
 import { LogoMark } from "@/components/logo";
 import {
   differentiators,
@@ -277,7 +276,6 @@ export default function HomePage() {
       </section>
 
       <CtaBand />
-      <Footer />
     </>
   );
 }
