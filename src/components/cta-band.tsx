@@ -25,10 +25,6 @@ export function CtaBand({
         compact
       />
       <div className="gradient-ink relative overflow-hidden">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-24 -right-24 h-112 w-md rounded-full bg-crimson/14 blur-[110px]"
-        />
         <div className="container-x relative z-10 grid gap-10 py-20 md:py-24 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
             <p className="eyebrow text-crimson">{kicker}</p>

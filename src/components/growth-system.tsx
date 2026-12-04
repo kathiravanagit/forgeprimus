@@ -39,12 +39,12 @@ export function GrowthSystem({ className }: { className?: string }) {
   return (
     <div
       className={cn(
-        "relative overflow-hidden border border-line-cream bg-cream text-charcoal",
+        "relative overflow-hidden border border-line bg-cream text-charcoal",
         className ?? ""
       )}
     >
       {/* Top header bar */}
-      <div className="flex items-center justify-between border-b border-line-cream px-3 py-2.5 sm:px-6 sm:py-4">
+      <div className="flex items-center justify-between border-b border-line px-3 py-2.5 sm:px-6 sm:py-4">
         <span className="text-[0.5rem] sm:text-[0.6rem] tracking-[0.2em] uppercase text-red font-bold">
           One Team
         </span>
@@ -61,7 +61,7 @@ export function GrowthSystem({ className }: { className?: string }) {
           <CornerTick className="bottom-0 right-0" />
           <CardContent className="p-4 sm:p-6 md:p-8 flex flex-col justify-between gap-4 h-full min-h-[180px] sm:min-h-[220px] md:min-h-[300px]">
             <div>
-              <p className="text-[0.5rem] sm:text-[0.55rem] tracking-[0.25em] uppercase text-red/50 mb-2 sm:mb-3">
+              <p className="text-[0.5rem] sm:text-[0.55rem] tracking-[0.25em] uppercase text-red mb-2 sm:mb-3">
                 Built around
               </p>
               <h2 className="text-[clamp(1.2rem,3.2vw,2.2rem)] font-bold leading-[1.05] text-cream">
@@ -106,7 +106,7 @@ export function GrowthSystem({ className }: { className?: string }) {
       </div>
 
       {/* Footer pipeline */}
-      <div className="border-t border-line-cream px-3 py-2.5 sm:px-6 sm:py-4">
+      <div className="border-t border-line px-3 py-2.5 sm:px-6 sm:py-4">
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[0.45rem] sm:text-[0.5rem] tracking-[0.16em] uppercase text-charcoal/50">
           <span>Strategy</span>
           <span className="text-red">→</span>

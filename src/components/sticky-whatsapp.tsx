@@ -9,7 +9,7 @@ export function StickyWhatsApp() {
       aria-label="Chat with Forgexmedia on WhatsApp"
       className="group fixed right-4 bottom-4 z-70 flex items-center gap-0 md:right-6 md:bottom-6"
     >
-      <span className="pointer-events-none hidden max-w-0 items-center overflow-hidden bg-ink py-3.5 pr-0 text-[0.6rem] font-bold tracking-[0.16em] whitespace-nowrap text-paper uppercase opacity-0 transition-all duration-500 group-hover:max-w-44 group-hover:pr-4 group-hover:opacity-100 md:flex">
+      <span className="gradient-card pointer-events-none hidden max-w-0 items-center overflow-hidden py-3.5 pr-0 text-[0.6rem] font-bold tracking-[0.16em] whitespace-nowrap text-paper uppercase opacity-0 transition-all duration-500 group-hover:max-w-44 group-hover:pr-4 group-hover:opacity-100 md:flex">
         Chat on WhatsApp
       </span>
       <span className="wa-halo wa-glow relative flex h-14.5 w-14.5 shrink-0 items-center justify-center rounded-full">

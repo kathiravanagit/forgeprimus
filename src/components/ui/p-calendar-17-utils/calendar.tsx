@@ -55,7 +55,7 @@ function Calendar({
           "text-muted-foreground rounded-md w-9 font-normal text-[0.8rem] uppercase tracking-wider",
         day: cn(
           buttonVariants({ variant: "ghost" }),
-          "h-9 w-9 p-0 font-normal text-ink aria-selected:bg-crimson aria-selected:text-primary-foreground hover:bg-crimson/10 hover:text-crimson"
+          "h-9 w-9 p-0 font-normal text-ink aria-selected:bg-crimson aria-selected:text-primary-foreground hover:bg-ink/10 hover:text-crimson"
         ),
         day_button:
           "h-full w-full flex items-center justify-center text-[0.8rem]",

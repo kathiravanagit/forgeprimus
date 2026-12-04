@@ -51,25 +51,26 @@
 
 :root {
   --paper: #e8dcc8;
-  --paper-deep: #e3d7c1;
+  --paper-deep: #dfd2bc;
   --ink: #111111;
   --crimson: #c8102e;
   --crimson-deep: #9e0c24;
   --line: rgba(17, 17, 17, 0.14);
   --line-soft: rgba(17, 17, 17, 0.08);
   --line-strong: rgba(17, 17, 17, 0.3);
+  --ink-gradient: linear-gradient(158deg, #1a1a1a 0%, #111111 52%, #0b0b0b 100%);
 
   --background: var(--paper);
   --foreground: var(--ink);
-  --card: #f4edde;
+  --card: #e8dcc8;
   --card-foreground: var(--ink);
-  --popover: #f7f0e3;
+  --popover: #e8dcc8;
   --popover-foreground: var(--ink);
   --primary: var(--crimson);
   --primary-foreground: #fbf6ec;
   --secondary: var(--ink);
   --secondary-foreground: var(--paper);
-  --muted: #dfd3be;
+  --muted: #dfd2bc;
   --muted-foreground: #6b6355;
   --accent: var(--crimson);
   --accent-foreground: #fbf6ec;
@@ -79,11 +80,11 @@
   --ring: var(--crimson);
   --radius: 0px;
 
-  /* Diagram palette - warm cream / true black / crimson #c8102e */
-  --cream: #f3efe6;
+  /* Diagram palette - beige #e8dcc8 / black #111111 / crimson #c8102e */
+  --cream: #e8dcc8;
   --charcoal: #111111;
   --red: #c8102e;
-  --line-cream: rgba(243, 239, 230, 0.16);
+  --line-cream: rgba(232, 220, 200, 0.16);
 }
 
 @layer base {
@@ -220,13 +221,13 @@
     border-color: var(--line-strong);
   }
   .btn-ghost:hover {
-    background: var(--ink);
+    background: var(--ink-gradient);
     color: var(--paper);
     border-color: var(--ink);
   }
 
   .btn-ink {
-    background: var(--ink);
+    background: var(--ink-gradient);
     color: var(--paper);
     border-color: var(--ink);
   }
@@ -384,29 +385,12 @@
   }
 
   .hero-wash {
-    background:
-      radial-gradient(
-        52% 46% at 84% 0%,
-        rgba(200, 16, 46, 0.055),
-        rgba(200, 16, 46, 0) 70%
-      ),
-      radial-gradient(
-        46% 46% at 6% 22%,
-        rgba(255, 255, 255, 0.5),
-        rgba(255, 255, 255, 0) 72%
-      ),
-      linear-gradient(180deg, #f1e8d7 0%, #ebe1cf 55%, #e8dcc8 100%);
+    background-color: var(--paper);
   }
 
-  /* Black surfaces: true black at the base, #111111 through the middle, one
-     faint crimson corner light. Never a flat #111 fill. */
+  /* Black surfaces: #111111 black gradient without pinkish/crimson haze. */
   .gradient-ink {
     background:
-      radial-gradient(
-        105% 80% at 88% 0%,
-        rgba(200, 16, 46, 0.13),
-        rgba(200, 16, 46, 0) 62%
-      ),
       radial-gradient(
         90% 70% at 0% 100%,
         rgba(255, 255, 255, 0.045),
@@ -415,9 +399,9 @@
       linear-gradient(158deg, #1a1a1a 0%, #111111 46%, #0b0b0b 100%);
   }
 
-  /* Diagram cards: the same black gradient, without the crimson light */
+  /* Diagram cards: the same black gradient */
   .gradient-card {
-    background: linear-gradient(158deg, #1a1a1a 0%, #111111 52%, #0d0d0d 100%);
+    background: var(--ink-gradient);
   }
   .gradient-card:hover {
     background: linear-gradient(158deg, #1f1f1f 0%, #141414 52%, #101010 100%);

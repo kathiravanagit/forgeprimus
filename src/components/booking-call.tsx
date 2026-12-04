@@ -206,10 +206,6 @@ export function BookingCall() {
   if (done) {
     return (
       <div className="gradient-ink relative overflow-hidden border border-paper/15 text-paper">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-24 -right-16 h-72 w-72 rounded-full bg-crimson/15 blur-[100px]"
-        />
         <div className="relative z-10 flex flex-col gap-8 p-6 md:p-10">
           <div>
             <p className="eyebrow text-crimson">Slot selected</p>
@@ -275,11 +271,6 @@ export function BookingCall() {
 
   return (
     <div className="gradient-ink relative overflow-hidden border border-paper/15 text-paper">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-28 -left-20 h-80 w-80 rounded-full bg-crimson/12 blur-[110px]"
-      />
-
       <div className="relative z-10 flex flex-wrap items-center justify-between gap-3 border-b border-paper/15 px-6 py-5">
         <div>
           <p className="text-[0.52rem] tracking-[0.2em] uppercase text-crimson">
@@ -376,7 +367,7 @@ export function BookingCall() {
                 Available every day. All times IST.
               </p>
               {errors.date ? (
-                <p className="mt-2 text-[0.66rem] text-[#ff8b9a]">
+                <p className="mt-2 border-l-2 border-crimson pl-2 text-[0.66rem] text-paper">
                   {errors.date}
                 </p>
               ) : null}
@@ -413,7 +404,9 @@ export function BookingCall() {
             })}
           </div>
           {errors.time ? (
-            <p className="mt-2 text-[0.66rem] text-[#ff8b9a]">{errors.time}</p>
+            <p className="mt-2 border-l-2 border-crimson pl-2 text-[0.66rem] text-paper">
+              {errors.time}
+            </p>
           ) : null}
 
           <p className="mt-6 text-[0.58rem] tracking-[0.18em] uppercase text-paper/60">
@@ -430,7 +423,7 @@ export function BookingCall() {
                   onClick={() => setCallType(type)}
                   className={
                     selected
-                      ? "flex items-center justify-center gap-2 border border-crimson bg-crimson/15 px-2 py-3 text-[0.66rem] font-bold text-paper"
+                      ? "flex items-center justify-center gap-2 border border-crimson bg-crimson px-2 py-3 text-[0.66rem] font-bold text-[#fbf6ec]"
                       : "flex items-center justify-center gap-2 border border-paper/15 px-2 py-3 text-[0.66rem] text-paper/70 transition-colors hover:border-crimson hover:text-paper"
                   }
                 >
@@ -468,7 +461,9 @@ export function BookingCall() {
               aria-invalid={Boolean(errors.name)}
             />
             {errors.name ? (
-              <p className="mt-1.5 text-[0.64rem] text-[#ff8b9a]">{errors.name}</p>
+              <p className="mt-1.5 border-l-2 border-crimson pl-2 text-[0.64rem] text-paper">
+                {errors.name}
+              </p>
             ) : null}
           </div>
 
@@ -487,7 +482,9 @@ export function BookingCall() {
               aria-invalid={Boolean(errors.email)}
             />
             {errors.email ? (
-              <p className="mt-1.5 text-[0.64rem] text-[#ff8b9a]">{errors.email}</p>
+              <p className="mt-1.5 border-l-2 border-crimson pl-2 text-[0.64rem] text-paper">
+                {errors.email}
+              </p>
             ) : null}
           </div>
 
@@ -507,7 +504,9 @@ export function BookingCall() {
                 aria-invalid={Boolean(errors.phone)}
               />
               {errors.phone ? (
-                <p className="mt-1.5 text-[0.64rem] text-[#ff8b9a]">{errors.phone}</p>
+                <p className="mt-1.5 border-l-2 border-crimson pl-2 text-[0.64rem] text-paper">
+                  {errors.phone}
+                </p>
               ) : null}
             </div>
           ) : null}
@@ -536,7 +535,9 @@ export function BookingCall() {
               ))}
             </select>
             {errors.service ? (
-              <p className="mt-1.5 text-[0.64rem] text-[#ff8b9a]">{errors.service}</p>
+              <p className="mt-1.5 border-l-2 border-crimson pl-2 text-[0.64rem] text-paper">
+                {errors.service}
+              </p>
             ) : null}
           </div>
 
