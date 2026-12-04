@@ -204,7 +204,7 @@ export default function HomePage() {
       </section>
 
       {/* Differentiators */}
-      <section className="border-y border-line bg-paper-deep/35">
+      <section className="border-y border-line bg-paper">
         <div className="container-x py-20 md:py-24">
           <Reveal>
             <SectionHead

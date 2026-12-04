@@ -128,7 +128,7 @@ export default function AboutPage() {
       </section>
 
       {/* Stats */}
-      <section className="border-y border-line bg-paper-deep/35">
+      <section className="border-y border-line bg-paper">
         <div className="container-x grid grid-cols-2 gap-y-9 py-12 md:grid-cols-3 md:gap-y-0 md:py-14">
           {stats.map((stat, i) => (
             <Reveal

@@ -79,7 +79,6 @@ export default function RootLayout({
         </main>
         <SiteFooter />
         <StickyWhatsApp />
-        <div className="paper-noise" aria-hidden="true" />
       </body>
     </html>
   );

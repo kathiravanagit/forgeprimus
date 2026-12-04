@@ -51,7 +51,7 @@
 
 :root {
   --paper: #e8dcc8;
-  --paper-deep: #dfd2bc;
+  --paper-deep: #e8dcc8;
   --ink: #111111;
   --crimson: #c8102e;
   --crimson-deep: #9e0c24;
@@ -70,7 +70,7 @@
   --primary-foreground: #fbf6ec;
   --secondary: var(--ink);
   --secondary-foreground: var(--paper);
-  --muted: #dfd2bc;
+  --muted: #e8dcc8;
   --muted-foreground: #6b6355;
   --accent: var(--crimson);
   --accent-foreground: #fbf6ec;
@@ -372,16 +372,6 @@
     border: 1px solid rgba(37, 211, 102, 0.55);
     animation: wa-pulse 3.4s ease-out infinite;
     pointer-events: none;
-  }
-
-  .paper-noise {
-    position: fixed;
-    inset: 0;
-    z-index: 90;
-    pointer-events: none;
-    opacity: 0.035;
-    mix-blend-mode: multiply;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
   }
 
   .hero-wash {
