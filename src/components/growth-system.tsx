@@ -56,7 +56,7 @@ export function GrowthSystem({ className }: { className?: string }) {
       {/* Main content: hub + node grid */}
       <div className="grid grid-cols-1 gap-3 p-3 sm:gap-6 sm:p-6 md:grid-cols-2">
         {/* Hub card */}
-        <Card className="bg-charcoal text-cream border-none shadow-[4px_4px_0_#c81e3a] relative animate-[card-enter_0.7s_ease-out_both]">
+        <Card className="gradient-card text-cream border-none shadow-[4px_4px_0_#c8102e] relative animate-[card-enter_0.7s_ease-out_both]">
           <CornerTick className="top-0 left-0" />
           <CornerTick className="bottom-0 right-0" />
           <CardContent className="p-4 sm:p-6 md:p-8 flex flex-col justify-between gap-4 h-full min-h-[180px] sm:min-h-[220px] md:min-h-[300px]">
@@ -89,8 +89,8 @@ export function GrowthSystem({ className }: { className?: string }) {
             <Card
               key={node.label}
               className={cn(
-                "bg-charcoal text-cream border border-line-cream hover:border-red/40 transition-all duration-300 hover:shadow-[2px_2px_0_#c81e3a] animate-[card-enter_0.6s_ease-out_both] overflow-visible",
-                i % 2 === 0 ? "shadow-[2px_2px_0_#c81e3a]" : ""
+                "gradient-card text-cream border border-line-cream hover:border-red/40 transition-all duration-300 hover:shadow-[2px_2px_0_#c8102e] animate-[card-enter_0.6s_ease-out_both] overflow-visible",
+                i % 2 === 0 ? "shadow-[2px_2px_0_#c8102e]" : ""
               )}
               style={{ animationDelay: `${0.15 + i * 0.1}s` }}
             >

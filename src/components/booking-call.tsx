@@ -208,7 +208,7 @@ export function BookingCall() {
       <div className="gradient-ink relative overflow-hidden border border-paper/15 text-paper">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -top-24 -right-16 h-72 w-72 rounded-full bg-crimson/25 blur-[100px]"
+          className="pointer-events-none absolute -top-24 -right-16 h-72 w-72 rounded-full bg-crimson/15 blur-[100px]"
         />
         <div className="relative z-10 flex flex-col gap-8 p-6 md:p-10">
           <div>
@@ -277,7 +277,7 @@ export function BookingCall() {
     <div className="gradient-ink relative overflow-hidden border border-paper/15 text-paper">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-28 -left-20 h-80 w-80 rounded-full bg-crimson/18 blur-[110px]"
+        className="pointer-events-none absolute -top-28 -left-20 h-80 w-80 rounded-full bg-crimson/12 blur-[110px]"
       />
 
       <div className="relative z-10 flex flex-wrap items-center justify-between gap-3 border-b border-paper/15 px-6 py-5">

@@ -50,8 +50,8 @@
 }
 
 :root {
-  --paper: #e8dccb;
-  --paper-deep: #e3d7c4;
+  --paper: #e8dcc8;
+  --paper-deep: #e3d7c1;
   --ink: #111111;
   --crimson: #c8102e;
   --crimson-deep: #9e0c24;
@@ -61,15 +61,15 @@
 
   --background: var(--paper);
   --foreground: var(--ink);
-  --card: #f4ede1;
+  --card: #f4edde;
   --card-foreground: var(--ink);
-  --popover: #f7f0e6;
+  --popover: #f7f0e3;
   --popover-foreground: var(--ink);
   --primary: var(--crimson);
   --primary-foreground: #fbf6ec;
   --secondary: var(--ink);
   --secondary-foreground: var(--paper);
-  --muted: #dfd3c1;
+  --muted: #dfd3be;
   --muted-foreground: #6b6355;
   --accent: var(--crimson);
   --accent-foreground: #fbf6ec;
@@ -79,10 +79,10 @@
   --ring: var(--crimson);
   --radius: 0px;
 
-  /* Diagram palette - warm cream / deep charcoal / bold crimson */
+  /* Diagram palette - warm cream / true black / crimson #c8102e */
   --cream: #f3efe6;
-  --charcoal: #151312;
-  --red: #c81e3a;
+  --charcoal: #111111;
+  --red: #c8102e;
   --line-cream: rgba(243, 239, 230, 0.16);
 }
 
@@ -301,11 +301,11 @@
   }
   select.field option {
     background-color: #111111;
-    color: #e8dccb;
+    color: #e8dcc8;
     font-weight: 700;
   }
   select.field option:disabled {
-    color: rgba(232, 220, 203, 0.5);
+    color: rgba(232, 220, 200, 0.5);
   }
 
   /* Form fields on the dark booking panel */
@@ -338,7 +338,7 @@
   }
   select.field-dark option {
     background-color: #111111;
-    color: #e8dccb;
+    color: #e8dcc8;
     font-weight: 700;
   }
 
@@ -395,16 +395,16 @@
         rgba(255, 255, 255, 0.5),
         rgba(255, 255, 255, 0) 72%
       ),
-      linear-gradient(180deg, #f1e8da 0%, #ebe1d2 55%, #e8dccb 100%);
+      linear-gradient(180deg, #f1e8d7 0%, #ebe1cf 55%, #e8dcc8 100%);
   }
 
-  /* Black surfaces: true black at the base, charcoal at the top, one soft
-     crimson corner light. Never a flat #111 fill. */
+  /* Black surfaces: true black at the base, #111111 through the middle, one
+     faint crimson corner light. Never a flat #111 fill. */
   .gradient-ink {
     background:
       radial-gradient(
         105% 80% at 88% 0%,
-        rgba(200, 16, 46, 0.2),
+        rgba(200, 16, 46, 0.13),
         rgba(200, 16, 46, 0) 62%
       ),
       radial-gradient(
@@ -412,7 +412,15 @@
         rgba(255, 255, 255, 0.045),
         rgba(255, 255, 255, 0) 60%
       ),
-      linear-gradient(158deg, #1f1f1f 0%, #141414 44%, #090909 100%);
+      linear-gradient(158deg, #1a1a1a 0%, #111111 46%, #0b0b0b 100%);
+  }
+
+  /* Diagram cards: the same black gradient, without the crimson light */
+  .gradient-card {
+    background: linear-gradient(158deg, #1a1a1a 0%, #111111 52%, #0d0d0d 100%);
+  }
+  .gradient-card:hover {
+    background: linear-gradient(158deg, #1f1f1f 0%, #141414 52%, #101010 100%);
   }
 
   .gradient-red {
