@@ -7,7 +7,6 @@ import { Marquee } from "@/components/marquee";
 import { PageHero } from "@/components/page-hero";
 import { Reveal } from "@/components/reveal";
 import Footer from "@/components/footer";
-import PCalendar17 from "@/components/ui/p-calendar-17";
 import { booking, site, whatsappHref } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -133,26 +132,6 @@ export default function ContactPage() {
               </div>
             </Reveal>
           </aside>
-        </div>
-      </section>
-
-      <section className="border-t border-line container-x py-20 md:py-24">
-        <div className="grid gap-10 lg:grid-cols-12">
-          <Reveal className="lg:col-span-4">
-            <p className="eyebrow text-crimson">Date picker</p>
-            <h2 className="display mt-5 text-[clamp(2rem,3.6vw,3rem)]">
-              Pick a date.
-            </h2>
-            <p className="lede mt-4 max-w-xl">
-              Select any date from the calendar below. Matches the website&apos;s
-              beige, crimson and black palette.
-            </p>
-          </Reveal>
-          <Reveal className="lg:col-span-7 lg:col-start-6" delay={0.06}>
-            <Suspense fallback={<div className="min-h-[600px]" aria-hidden="true" />}>
-              <PCalendar17 />
-            </Suspense>
-          </Reveal>
         </div>
       </section>
 
