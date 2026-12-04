@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
 import { CountUp } from "@/components/count-up";
-import { FunnelLeak } from "@/components/funnel-leak";
 import { GrowthSystem } from "@/components/growth-system";
 import { Marquee } from "@/components/marquee";
 import { Reveal } from "@/components/reveal";
@@ -11,7 +10,6 @@ import { SplitHeading } from "@/components/split-heading";
 import { LogoMark } from "@/components/logo";
 import {
   differentiators,
-  process,
   services,
   site,
   stats,
@@ -98,7 +96,7 @@ export default function HomePage() {
 
       {/* Stats */}
       <section className="border-b border-line">
-        <div className="container-x grid grid-cols-2 gap-y-10 py-14 md:grid-cols-4 md:gap-y-0 md:py-16">
+        <div className="container-x grid grid-cols-2 gap-y-10 py-14 md:grid-cols-3 md:gap-y-0 md:py-16">
           {stats.map((stat, i) => (
             <Reveal
               key={stat.label}
@@ -138,74 +136,77 @@ export default function HomePage() {
             }
             intro={
               <p>
-                Most brands stall for the same reason: the work is competent,
-                but the position is vague. We fix the position first, then make
-                everything else impossible to scroll past.
+                Most brands do not have a marketing problem. They have a
+                position problem: the work is fine, but nobody can say what
+                makes them different. We fix that first.
               </p>
             }
           />
         </Reveal>
 
-        <div className="mt-14 grid gap-12 lg:grid-cols-12 lg:gap-16">
-          <Reveal className="lg:col-span-5" y={34}>
-            <FunnelLeak />
-          </Reveal>
-
-          <div className="lg:col-span-7">
-            <div className="border-t border-line">
-              {[
-                {
-                  k: "01",
-                  t: "A position you can defend",
-                  b: "We find the sharpest true thing about you and build the story around it. Not a niche, not a slogan - a point of view your customer can repeat.",
-                },
-                {
-                  k: "02",
-                  t: "Content that keeps up",
-                  b: "Posts, videos, ads and your website run on one calendar. Your online presence stops looking like a side project and starts looking like a business.",
-                },
-                {
-                  k: "03",
-                  t: "A review you can act on",
-                  b: "Every month you get the numbers that matter and a short list of what changes next. No 40-slide deck, no vanity metrics.",
-                },
-              ].map((item, i) => (
-                <Reveal
-                  key={item.k}
-                  delay={i * 0.05}
-                  className="group border-b border-line py-7 first:pt-0 md:py-8"
-                >
-                  <div className="flex gap-5 md:gap-8">
-                    <span className="mt-1.5 text-[0.62rem] tracking-[0.18em] text-crimson">
-                      {item.k}
-                    </span>
-                    <div>
-                      <h3 className="display text-[1.35rem] leading-tight md:text-[1.6rem]">
-                        {item.t}
-                      </h3>
-                      <p className="mt-3 max-w-xl text-[0.86rem] leading-[1.75] text-ink/66">
-                        {item.b}
-                      </p>
-                    </div>
-                  </div>
-                </Reveal>
-              ))}
-            </div>
-
-            <Reveal className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
-              <Link
-                href="/about"
-                className="link-underline text-[0.68rem] tracking-[0.16em] uppercase"
-              >
-                How we work
-                <span aria-hidden="true">↗</span>
-              </Link>
-              <p className="text-[0.66rem] tracking-[0.02em] text-ink/58">
-                One team, from first idea to published work.
+        <div className="mt-14 grid gap-x-10 gap-y-10 md:grid-cols-3">
+          {[
+            {
+              k: "01",
+              t: "A position you can defend",
+              b: "We find the sharpest true thing about you and build the story around it. Not a slogan - a point of view your customer can repeat after one meeting.",
+              tags: null,
+            },
+            {
+              k: "02",
+              t: "Content that keeps up",
+              b: "One plan covers everything that goes out, so your pages look active and consistent instead of looking like a side project.",
+              tags: ["Content", "Shoots", "Edited video", "Posting"],
+            },
+            {
+              k: "03",
+              t: "A report you can act on",
+              b: "Every month you get the numbers that matter and a short list of what changes next. No 40-slide deck.",
+              tags: null,
+            },
+          ].map((item, i) => (
+            <Reveal
+              key={item.k}
+              delay={i * 0.05}
+              className="border-t border-line pt-6"
+            >
+              <span className="text-[0.62rem] tracking-[0.18em] text-crimson">
+                {item.k}
+              </span>
+              <h3 className="display mt-4 text-[1.45rem] leading-tight md:text-[1.6rem]">
+                {item.t}
+              </h3>
+              <p className="mt-3 max-w-xl text-[0.86rem] leading-[1.75] text-ink/66">
+                {item.b}
               </p>
+              {item.tags ? (
+                <ul className="mt-5 flex flex-wrap gap-2">
+                  {item.tags.map((tag) => (
+                    <li
+                      key={tag}
+                      className="border border-line-soft px-2.5 py-1 text-[0.58rem] tracking-[0.14em] uppercase text-ink/60"
+                    >
+                      {tag}
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
             </Reveal>
-          </div>
+          ))}
         </div>
+
+        <Reveal className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-line pt-6">
+          <Link
+            href="/about"
+            className="link-underline text-[0.68rem] tracking-[0.16em] uppercase"
+          >
+            How we work
+            <span aria-hidden="true">↗</span>
+          </Link>
+          <p className="text-[0.66rem] tracking-[0.02em] text-ink/58">
+            One team, from first idea to published work.
+          </p>
+        </Reveal>
       </section>
 
       {/* Differentiators */}
@@ -214,9 +215,8 @@ export default function HomePage() {
           <Reveal>
             <SectionHead
               index="02"
-              label="The difference"
-              title="What makes us different?"
-              intro="Five things we refuse to compromise on, even when it would be easier to."
+              title="What makes us different"
+              intro="We do not start with posts. We start with your business - then build the marketing around what is true."
             />
           </Reveal>
 
@@ -259,7 +259,7 @@ export default function HomePage() {
                 to grow online<span className="text-crimson">.</span>
               </>
             }
-            intro="Start with one service, or run the whole system. Every engagement begins with the same question: what should people believe about you?"
+            intro="Start with the part you need most. Every service begins the same way: we understand the business before we make anything."
             action={
               <Link
                 href="/services"
@@ -276,69 +276,11 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Process */}
-      <section className="gradient-ink relative overflow-hidden text-paper">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute top-1/2 left-1/2 h-[36rem] w-[36rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-crimson/10 blur-[130px]"
-        />
-        <div className="container-x relative z-10 py-20 md:py-28">
-          <Reveal>
-            <SectionHead
-              index="04"
-              label="The method"
-              title={
-                <>
-                  A route, not a
-                  <br />
-                  list of tactics<span className="text-crimson">.</span>
-                </>
-              }
-              intro="Four phases. Each one has an output you can hold us to."
-              invert
-            />
-          </Reveal>
-
-          <div className="mt-14 grid gap-x-8 gap-y-10 md:grid-cols-2 lg:grid-cols-4">
-            {process.map((step, i) => (
-              <Reveal key={step.n} delay={i * 0.06}>
-                <div className="border-t border-paper/20 pt-5">
-                  <div className="flex items-baseline justify-between">
-                    <span className="display text-[3.4rem] leading-none text-paper/15">
-                      {step.n}
-                    </span>
-                    <span className="text-[0.56rem] tracking-[0.16em] uppercase text-crimson">
-                      {step.meta}
-                    </span>
-                  </div>
-                  <h3 className="display mt-6 text-[1.45rem]">{step.title}</h3>
-                  <p className="mt-3 text-[0.82rem] leading-[1.75] text-paper/66">
-                    {step.body}
-                  </p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-
-          <Reveal className="mt-14 flex flex-wrap items-center justify-between gap-4 border-t border-paper/20 pt-6">
-            <p className="text-[0.66rem] tracking-[0.12em] uppercase text-paper/60">
-              Strategy calls every day, 7–10 pm IST
-            </p>
-            <Link
-              href="/contact#book"
-              className="link-underline text-[0.68rem] tracking-[0.16em] text-paper uppercase"
-            >
-              Start with a call <span aria-hidden="true">↗</span>
-            </Link>
-          </Reveal>
-        </div>
-      </section>
-
       {/* Testimonials */}
       <section className="container-x py-20 md:py-28">
         <Reveal>
           <p className="eyebrow flex items-center gap-3 text-ink/60">
-            <span className="text-crimson">05</span>
+            <span className="text-crimson">04</span>
             <span className="h-px w-6 bg-line-strong" />
             In their words
           </p>

@@ -9,7 +9,7 @@ type MarqueeProps = {
 };
 
 const tones = {
-  ink: "bg-ink text-paper",
+  ink: "gradient-ink text-paper",
   paper: "bg-paper text-ink border-y border-line",
   crimson: "bg-crimson text-[#FBF6EC]",
 };

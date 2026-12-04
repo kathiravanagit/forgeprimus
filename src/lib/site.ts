@@ -46,12 +46,11 @@ export const booking = {
     "9:30 pm",
   ],
   types: ["Google Meet", "Phone call"] as const,
-  services: ["Digital Marketing", "Personal Branding"],
+  services: ["Personal Branding", "Digital Marketing"],
 };
 
 export const stats = [
   { value: 8, suffix: "", label: "Core services", note: "one connected team" },
-  { value: 3, suffix: "", label: "Ways to work", note: "starter, monthly, support" },
   { value: 6, suffix: "", label: "Call slots a day", note: "7–10 pm IST" },
   { value: 30, suffix: " min", label: "Strategy calls", note: "free, no deck" },
 ];
@@ -84,9 +83,9 @@ export const services: Service[] = [
     n: "02",
     slug: "content-creation",
     title: "Content Creation",
-    tagline: "Content that brings you customers.",
+    tagline: "Views, reach and real leads.",
     description:
-      "We plan and write posts that answer your customers' questions and make them want to contact you.",
+      "We plan and write posts that get seen and bring people to you - views, reach and actual enquiries, not just likes.",
     deliverables: [
       "A 3-month content plan",
       "Topic ideas",
@@ -111,24 +110,24 @@ export const services: Service[] = [
   {
     n: "04",
     slug: "photo-video-shoots",
-    title: "Photo & Video Shoots",
-    tagline: "One shoot. Content for months.",
+    title: "Professional Shoots",
+    tagline: "Creative shoots, not a talking head.",
     description:
-      "We plan the shoot, direct it and edit the results. You get professional photos and videos ready for your website, ads and social media.",
+      "We shoot with professional cameras and a creative plan: real people, real movement and real places. Not a static setup in one room like most agencies.",
     deliverables: [
-      "Shoot idea and plan",
-      "Shot list and schedule",
-      "Direction and styling on the day",
-      "Edited photos and videos",
+      "Shoot concept and plan",
+      "Location, styling and shot list",
+      "Direction on the day",
+      "Edited clips and frames",
     ],
   },
   {
     n: "05",
     slug: "social-media-management",
     title: "Social Media Management",
-    tagline: "We handle your social media for you.",
+    tagline: "Your pages, handled end to end.",
     description:
-      "We plan, post and reply on your pages every day, so you stay active without spending your time on it.",
+      "We take over your social media completely - planning, posting, replies and reporting. You do not have to think about it.",
     deliverables: [
       "Monthly posting calendar",
       "Posting and scheduling",
@@ -142,7 +141,7 @@ export const services: Service[] = [
     title: "Analytics & Reports",
     tagline: "Know what's working.",
     description:
-      "We track your website and social media results and explain them in simple words. You'll know what to keep, what to stop and what to try next.",
+      "We track what your website and pages actually do, then send one clear report every month: what worked and what to change.",
     deliverables: [
       "Tracking setup",
       "One simple dashboard",
@@ -153,7 +152,7 @@ export const services: Service[] = [
   {
     n: "07",
     slug: "marketing-growth-plan",
-    title: "Marketing & Growth Plan",
+    title: "Marketing Plan",
     tagline: "A clear plan to get more customers.",
     description:
       "We look at what you sell, who you sell to and your budget. Then we give you a step-by-step plan to grow.",
@@ -168,9 +167,9 @@ export const services: Service[] = [
     n: "08",
     slug: "website-design-development",
     title: "Website Design & Development",
-    tagline: "A website that works for you 24/7.",
+    tagline: "A website that brings you leads.",
     description:
-      "We build a fast, good-looking website that explains your business clearly and makes it easy for visitors to contact you.",
+      "We build a fast, clear website that turns visitors into enquiries - and tells you where those enquiries came from.",
     deliverables: [
       "Page layout and content",
       "Custom design",
@@ -183,55 +182,28 @@ export const services: Service[] = [
 export const differentiators = [
   {
     n: "01",
-    title: "Strategy before content.",
-    body: "We start with the business: offer, buyer, proof, price. Content is the output, never the starting point.",
+    title: "We learn your business first.",
+    body: "Before we plan a single post, we sit with you. What you sell, who buys it, what it costs in your market, and where you really stand today.",
   },
   {
     n: "02",
-    title: "One team. No hand-offs.",
-    body: "The people in your kickoff are the people in your files. One short chain from idea to published work.",
+    title: "We look at your market and prices.",
+    body: "We check what others in your field charge and how they present themselves, so your position makes sense next to the real alternatives your customer is comparing.",
   },
   {
     n: "03",
-    title: "Built for the business, not the algorithm.",
-    body: "Trends are tools, not direction. We build a point of view that survives the next format change.",
+    title: "We decide the position, then the content.",
+    body: "Only after that do we decide how you should be seen. Every post, page and video follows that one decision instead of guessing week by week.",
   },
   {
     n: "04",
-    title: "Numbers we can defend.",
-    body: "Every engagement has a metric and a review date. If it is not working, you hear it from us first.",
+    title: "One team, start to finish.",
+    body: "Strategy, content, shoots, social media and ads sit with the same small team. Nothing gets handed to a stranger halfway through.",
   },
   {
     n: "05",
-    title: "Design that looks like you.",
-    body: "No moodboard roulette. Your visual world is derived from your story, audience and ambition.",
-  },
-];
-
-export const process = [
-  {
-    n: "01",
-    title: "Diagnose",
-    body: "A deep read of your offer, audience, funnel and existing content. We leave with a clear diagnosis, not a deck of adjectives.",
-    meta: "Week 1–2",
-  },
-  {
-    n: "02",
-    title: "Position",
-    body: "We sharpen the message, the visual world and the content pillars. One document becomes the reference for everything after.",
-    meta: "Week 3–4",
-  },
-  {
-    n: "03",
-    title: "Produce",
-    body: "Shoots, edits, copy and publishing run on a monthly calendar. You review in batches; we handle the operational weight.",
-    meta: "Month 2 onward",
-  },
-  {
-    n: "04",
-    title: "Compound",
-    body: "Monthly reviews read the numbers and reallocate effort. Winning angles get more budget; the rest gets cut without ceremony.",
-    meta: "Every 30 days",
+    title: "Reports you can actually use.",
+    body: "Every month you get what worked, what did not, and the three things we are changing next. No 40-slide deck, and no numbers that only look good.",
   },
 ];
 

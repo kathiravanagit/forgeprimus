@@ -133,7 +133,7 @@ export function SiteNav() {
 
       <div
         className={cn(
-          "fixed inset-0 z-78 flex flex-col bg-ink text-paper transition-[opacity,visibility] duration-500 lg:hidden",
+          "fixed inset-0 z-78 flex flex-col gradient-ink text-paper transition-[opacity,visibility] duration-500 lg:hidden",
           open ? "visible opacity-100" : "invisible opacity-0",
         )}
         role="dialog"

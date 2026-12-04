@@ -188,12 +188,15 @@ export function ContactForm() {
           <option value="" disabled>
             Select a service
           </option>
+          <option value="Personal Branding">Personal Branding</option>
           <option value="Digital Marketing">Digital Marketing</option>
-          {services.map((item) => (
-            <option key={item.slug} value={item.title}>
-              {item.title}
-            </option>
-          ))}
+          {services
+            .filter((item) => item.slug !== "personal-branding")
+            .map((item) => (
+              <option key={item.slug} value={item.title}>
+                {item.title}
+              </option>
+            ))}
           <option value="Not sure yet">Not sure yet</option>
         </select>
       </div>

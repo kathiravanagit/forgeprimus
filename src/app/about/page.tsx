@@ -128,7 +128,7 @@ export default function AboutPage() {
 
       {/* Stats */}
       <section className="border-y border-line bg-paper-deep/35">
-        <div className="container-x grid grid-cols-2 gap-y-9 py-12 md:grid-cols-4 md:gap-y-0 md:py-14">
+        <div className="container-x grid grid-cols-2 gap-y-9 py-12 md:grid-cols-3 md:gap-y-0 md:py-14">
           {stats.map((stat, i) => (
             <Reveal
               key={stat.label}

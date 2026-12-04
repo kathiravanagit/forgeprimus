@@ -46,27 +46,27 @@
 }
 
 :root {
-  --paper: #e8dcc8;
-  --paper-deep: #dccbae;
+  --paper: #e8dccb;
+  --paper-deep: #e3d7c4;
   --ink: #111111;
   --crimson: #c8102e;
   --crimson-deep: #9e0c24;
-  --line: rgba(17, 17, 17, 0.16);
-  --line-soft: rgba(17, 17, 17, 0.09);
-  --line-strong: rgba(17, 17, 17, 0.34);
+  --line: rgba(17, 17, 17, 0.14);
+  --line-soft: rgba(17, 17, 17, 0.08);
+  --line-strong: rgba(17, 17, 17, 0.3);
 
   --background: var(--paper);
   --foreground: var(--ink);
-  --card: #efe5d3;
+  --card: #f4ede1;
   --card-foreground: var(--ink);
-  --popover: #f1e8d8;
+  --popover: #f7f0e6;
   --popover-foreground: var(--ink);
   --primary: var(--crimson);
   --primary-foreground: #fbf6ec;
   --secondary: var(--ink);
   --secondary-foreground: var(--paper);
-  --muted: #ded0b8;
-  --muted-foreground: #6b6254;
+  --muted: #dfd3c1;
+  --muted-foreground: #6b6355;
   --accent: var(--crimson);
   --accent-foreground: #fbf6ec;
   --destructive: #9e0c24;
@@ -291,11 +291,11 @@
   }
   select.field option {
     background-color: #111111;
-    color: #e8dcc8;
+    color: #e8dccb;
     font-weight: 700;
   }
   select.field option:disabled {
-    color: rgba(232, 220, 200, 0.5);
+    color: rgba(232, 220, 203, 0.5);
   }
 
   /* Form fields on the dark booking panel */
@@ -328,7 +328,7 @@
   }
   select.field-dark option {
     background-color: #111111;
-    color: #e8dcc8;
+    color: #e8dccb;
     font-weight: 700;
   }
 
@@ -368,7 +368,7 @@
     inset: 0;
     z-index: 90;
     pointer-events: none;
-    opacity: 0.05;
+    opacity: 0.035;
     mix-blend-mode: multiply;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
   }
@@ -376,20 +376,33 @@
   .hero-wash {
     background:
       radial-gradient(
-        58% 52% at 82% 4%,
-        rgba(200, 16, 46, 0.15),
-        rgba(200, 16, 46, 0) 68%
+        52% 46% at 84% 0%,
+        rgba(200, 16, 46, 0.055),
+        rgba(200, 16, 46, 0) 70%
       ),
       radial-gradient(
-        40% 40% at 4% 30%,
-        rgba(255, 255, 255, 0.34),
-        rgba(255, 255, 255, 0) 70%
+        46% 46% at 6% 22%,
+        rgba(255, 255, 255, 0.5),
+        rgba(255, 255, 255, 0) 72%
       ),
-      linear-gradient(180deg, #e8dcc8 0%, #e5d7c0 62%, #e8dcc8 100%);
+      linear-gradient(180deg, #f1e8da 0%, #ebe1d2 55%, #e8dccb 100%);
   }
 
+  /* Black surfaces: true black at the base, charcoal at the top, one soft
+     crimson corner light. Never a flat #111 fill. */
   .gradient-ink {
-    background: linear-gradient(140deg, #111111 0%, #181412 58%, #2a1015 100%);
+    background:
+      radial-gradient(
+        105% 80% at 88% 0%,
+        rgba(200, 16, 46, 0.2),
+        rgba(200, 16, 46, 0) 62%
+      ),
+      radial-gradient(
+        90% 70% at 0% 100%,
+        rgba(255, 255, 255, 0.045),
+        rgba(255, 255, 255, 0) 60%
+      ),
+      linear-gradient(158deg, #1f1f1f 0%, #141414 44%, #090909 100%);
   }
 
   .gradient-red {

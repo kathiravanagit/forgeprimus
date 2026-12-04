@@ -2,14 +2,14 @@ const nodes = [
   {
     x: 310,
     y: 64,
-    label: "Search visibility",
-    icon: "search",
+    label: "Brand visibility",
+    icon: "eye",
   },
   {
     x: 108,
     y: 168,
-    label: "Automation & analytics",
-    icon: "chart",
+    label: "Positioning",
+    icon: "target",
   },
   {
     x: 512,
@@ -20,7 +20,7 @@ const nodes = [
   {
     x: 108,
     y: 392,
-    label: "Lead nurturing",
+    label: "Leads",
     icon: "users",
   },
   {
@@ -32,7 +32,7 @@ const nodes = [
   {
     x: 310,
     y: 492,
-    label: "Conversion website",
+    label: "Conversion site",
     icon: "monitor",
   },
 ] as const;
@@ -47,18 +47,19 @@ function NodeIcon({ name }: { name: (typeof nodes)[number]["icon"] }) {
   };
 
   switch (name) {
-    case "search":
+    case "eye":
       return (
         <g {...stroke}>
-          <circle cx="23" cy="23" r="6.2" />
-          <path d="M28 28l5 5" />
+          <path d="M16 23c2.4-3.4 4.8-5.1 7.5-5.1s5.1 1.7 7.5 5.1c-2.4 3.4-4.8 5.1-7.5 5.1S18.4 26.4 16 23z" />
+          <circle cx="23.5" cy="23" r="2.4" />
         </g>
       );
-    case "chart":
+    case "target":
       return (
         <g {...stroke}>
-          <path d="M18 30v-5M23 30v-9M28 30v-4" />
-          <path d="M17 18l5 4 7-6" />
+          <circle cx="23" cy="23" r="7" />
+          <circle cx="23" cy="23" r="2.4" />
+          <path d="M23 14v-2.5M23 32v2.5M14 23h-2.5M32 23h2.5" />
         </g>
       );
     case "arrow":
@@ -97,11 +98,11 @@ function NodeIcon({ name }: { name: (typeof nodes)[number]["icon"] }) {
 export function GrowthSystem({ className }: { className?: string }) {
   return (
     <div
-      className={`relative overflow-hidden border border-paper/12 bg-[radial-gradient(120%_120%_at_50%_0%,#1d1214_0%,#0b0b0b_58%,#090909_100%)] text-paper ${className ?? ""}`}
+      className={`relative overflow-hidden border border-paper/12 bg-[radial-gradient(120%_120%_at_50%_0%,#1f1c1c_0%,#111111_56%,#080808_100%)] text-paper ${className ?? ""}`}
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-0 left-1/2 h-64 w-64 -translate-x-1/2 rounded-full bg-crimson/18 blur-[90px]"
+        className="pointer-events-none absolute top-0 left-1/2 h-64 w-64 -translate-x-1/2 rounded-full bg-crimson/10 blur-[90px]"
       />
 
       <div className="relative z-10 flex items-center justify-between border-b border-paper/12 px-5 py-4">
@@ -115,7 +116,7 @@ export function GrowthSystem({ className }: { className?: string }) {
 
       <div
         role="img"
-        aria-label="A diagram of six connected services - search visibility, automation and analytics, performance ads, lead nurturing, brand and content, and a conversion website - built around your business goals."
+        aria-label="A diagram of six connected services - brand visibility, positioning, performance ads, leads, brand and content, and a conversion site - built around your business goals."
         className="relative z-10 px-2 py-3 sm:px-4"
       >
         <svg viewBox="0 0 620 560" className="h-auto w-full" aria-hidden="true">
@@ -254,7 +255,7 @@ export function GrowthSystem({ className }: { className?: string }) {
                 x={node.x}
                 y={node.y + 46}
                 textAnchor="middle"
-                fill="#e8dcc8"
+                fill="#e8dccb"
                 fontSize="13"
                 fontWeight="700"
               >

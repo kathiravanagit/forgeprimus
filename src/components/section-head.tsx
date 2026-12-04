@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 
 type SectionHeadProps = {
   index: string;
-  label: string;
+  label?: string;
   title: ReactNode;
   intro?: ReactNode;
   className?: string;
@@ -30,8 +30,14 @@ export function SectionHead({
           )}
         >
           <span className={invert ? "text-crimson" : "text-crimson"}>{index}</span>
-          <span className={cn("h-px w-6", invert ? "bg-paper/25" : "bg-line-strong")} />
-          {label}
+          {label ? (
+            <>
+              <span
+                className={cn("h-px w-6", invert ? "bg-paper/25" : "bg-line-strong")}
+              />
+              {label}
+            </>
+          ) : null}
         </p>
         {action}
       </div>
