@@ -12,9 +12,12 @@ function GoogleFormLink() {
       href={site.googleFormUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="font-bold text-ink underline decoration-crimson/50 underline-offset-4 transition-colors hover:text-crimson hover:decoration-crimson"
+      className="group mx-1 inline-flex items-center gap-1.5 border border-crimson bg-crimson px-3 py-1.5 text-[0.85rem] leading-none font-bold tracking-[0.02em] text-[#fbf6ec] transition-colors hover:border-crimson-deep hover:bg-crimson-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
     >
-      Google Form <span aria-hidden="true">↗</span>
+      Google Form
+      <span className="arrow-move" aria-hidden="true">
+        ↗
+      </span>
     </a>
   );
 }
@@ -85,7 +88,7 @@ export function ContactForm() {
         {site.googleFormUrl ? (
           <div className="mt-8 border-t border-line pt-6">
             <p className="eyebrow text-crimson">After WhatsApp</p>
-            <p className="mt-3 max-w-md text-[0.85rem] leading-relaxed text-ink/70">
+            <p className="mt-4 max-w-lg text-[0.95rem] leading-[2.1] text-ink">
               Fill this <GoogleFormLink /> to connect with us. We&apos;ll reach
               out to you.
             </p>
@@ -245,9 +248,13 @@ export function ContactForm() {
       </div>
 
       {site.googleFormUrl ? (
-        <div className="mt-8 border border-line bg-card p-6 sm:col-span-2 md:p-7">
+        <div className="relative mt-8 overflow-hidden border border-line bg-card p-6 sm:col-span-2 md:p-8">
+          <span
+            className="absolute inset-x-0 top-0 h-[3px] bg-crimson"
+            aria-hidden="true"
+          />
           <p className="eyebrow text-crimson">Prefer a form?</p>
-          <p className="mt-3 max-w-md text-[0.85rem] leading-relaxed text-ink/70">
+          <p className="mt-4 max-w-xl text-[1.02rem] leading-[2.1] text-ink">
             Fill this <GoogleFormLink /> to connect with us. We&apos;ll reach
             out to you.
           </p>
