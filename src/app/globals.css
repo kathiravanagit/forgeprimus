@@ -32,6 +32,10 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
 
+  --color-cream: var(--cream);
+  --color-charcoal: var(--charcoal);
+  --color-red: var(--red);
+
   --font-sans: var(--font-dm-sans);
   --font-display: var(--font-montserrat);
   --font-mono: var(--font-dm-sans);
@@ -74,6 +78,12 @@
   --input: rgba(17, 17, 17, 0.22);
   --ring: var(--crimson);
   --radius: 0px;
+
+  /* Diagram palette - warm cream / deep charcoal / bold crimson */
+  --cream: #f3efe6;
+  --charcoal: #151312;
+  --red: #c81e3a;
+  --line-cream: rgba(243, 239, 230, 0.16);
 }
 
 @layer base {
