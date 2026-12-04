@@ -10,13 +10,11 @@ import { cn } from "@/lib/utils";
 export function SiteNav() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const progress = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     const onScroll = () => {
       const y = window.scrollY;
-      setScrolled(y > 12);
       const height =
         document.documentElement.scrollHeight - window.innerHeight;
       const ratio = height > 0 ? Math.min(y / height, 1) : 0;
@@ -55,10 +53,7 @@ export function SiteNav() {
     <>
       <header
         className={cn(
-          "sticky top-0 z-50 border-b transition-colors duration-500",
-          scrolled
-            ? "border-line bg-paper"
-            : "border-line/60 bg-paper/80 backdrop-blur-sm",
+          "sticky top-0 z-50 border-b border-line bg-paper transition-colors duration-500",
         )}
       >
         <div className="container-x flex h-18.5 items-center justify-between gap-6">
