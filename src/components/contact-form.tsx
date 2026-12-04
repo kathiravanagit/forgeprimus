@@ -206,7 +206,7 @@ export function ContactForm() {
           <option value="" disabled>
             Select a range
           </option>
-          <option value="Under ₹50K">Under ₹50K</option>
+          <option value="₹50K">₹50K</option>
           <option value="₹50K – ₹1L">₹50K – ₹1L</option>
           <option value="₹1L – ₹2L">₹1L – ₹2L</option>
           <option value="₹2L – ₹3L">₹2L – ₹3L</option>
